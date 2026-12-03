@@ -27,18 +27,6 @@ class Bridge extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // return MaterialApp(
-    //       themeMode: ThemeMode.system,
-    //       theme: ThemeData(
-    //         // colorScheme: lightScheme,
-    //         useMaterial3: true,
-    //       ),
-    //       darkTheme: ThemeData(
-    //         // colorScheme: darkScheme,
-    //         useMaterial3: true,
-    //       ),
-    //       home: Init(),
-    //     );
     return DynamicColorBuilder(
       builder: (lightDynamic, darkDynamic) {
         ColorScheme lightScheme;

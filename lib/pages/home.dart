@@ -51,7 +51,7 @@ class HomePage extends StatelessWidget {
                       ),
                       FilledButton(
                         onPressed: () {
-                          Navigator.of(context).push(MaterialPageRoute(builder: (context) => WebViewPageGekiChuMai(regionVersion: "", game: "sdvxNabla")));
+                          Navigator.of(context).push(MaterialPageRoute(builder: (context) => WebViewPageGekiChuMai(regionVersion: "", game: "sdvx")));
                         },
                         child: Text("SOUND VOLTEX"),
                       ),

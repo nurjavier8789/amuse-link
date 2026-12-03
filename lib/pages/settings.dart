@@ -201,7 +201,7 @@ class _SettingsPageState extends State<SettingsPage> {
               icon: Icon(Icons.delete, size: 24),
               label: const Padding(
                 padding: EdgeInsets.all(14),
-                child: Text("Clear Cookies", style: TextStyle(fontSize: 18, fontFamily: "Google Sans", color: Colors.white)),
+                child: Text("Clear Cookies", style: TextStyle(fontSize: 18, fontFamily: "Google Sans")),
               ),
             ),
             ElevatedButton.icon(
@@ -217,7 +217,7 @@ class _SettingsPageState extends State<SettingsPage> {
               icon: Icon(Icons.zoom_in, size: 24),
               label: const Padding(
                 padding: EdgeInsets.all(14),
-                child: Text("Edit zoom page", style: TextStyle(fontSize: 18, fontFamily: "Google Sans", color: Colors.white)),
+                child: Text("Edit zoom page", style: TextStyle(fontSize: 18, fontFamily: "Google Sans")),
               ),
             ),
             Divider(
