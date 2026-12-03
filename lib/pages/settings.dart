@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'package:http/http.dart' as http;
 import 'package:url_launcher/url_launcher.dart';
@@ -197,11 +197,13 @@ class _SettingsPageState extends State<SettingsPage> {
                 backgroundColor: const Color.fromRGBO(0, 0, 0, 0),
                 shadowColor: const Color.fromRGBO(0, 0, 0, 0),
                 shape: LinearBorder(),
+                foregroundColor: Theme.of(context).colorScheme.onSurface,
+                iconColor: Theme.of(context).colorScheme.primary,
               ),
               icon: Icon(Icons.delete, size: 24),
               label: const Padding(
                 padding: EdgeInsets.all(14),
-                child: Text("Clear Cookies", style: TextStyle(fontSize: 18, fontFamily: "Google Sans", color: Colors.white)),
+                child: Text("Clear Cookies", style: TextStyle(fontSize: 18, fontFamily: "Google Sans")),
               ),
             ),
             ElevatedButton.icon(
@@ -213,11 +215,13 @@ class _SettingsPageState extends State<SettingsPage> {
                 backgroundColor: const Color.fromRGBO(0, 0, 0, 0),
                 shadowColor: const Color.fromRGBO(0, 0, 0, 0),
                 shape: LinearBorder(),
+                foregroundColor: Theme.of(context).colorScheme.onSurface,
+                iconColor: Theme.of(context).colorScheme.primary,
               ),
               icon: Icon(Icons.zoom_in, size: 24),
               label: const Padding(
                 padding: EdgeInsets.all(14),
-                child: Text("Edit zoom page", style: TextStyle(fontSize: 18, fontFamily: "Google Sans", color: Colors.white)),
+                child: Text("Edit zoom page", style: TextStyle(fontSize: 18, fontFamily: "Google Sans")),
               ),
             ),
             Divider(
@@ -232,11 +236,13 @@ class _SettingsPageState extends State<SettingsPage> {
                 backgroundColor: const Color.fromRGBO(0, 0, 0, 0),
                 shadowColor: const Color.fromRGBO(0, 0, 0, 0),
                 shape: LinearBorder(),
+                foregroundColor: Theme.of(context).colorScheme.onSurface,
+                iconColor: Theme.of(context).colorScheme.primary,
               ),
               icon: Icon(Icons.new_releases, size: 24),
               label: const Padding(
                 padding: EdgeInsets.all(14),
-                child: Text("Check for update", style: TextStyle(fontSize: 18, fontFamily: "Google Sans", color: Colors.white)),
+                child: Text("Check for update", style: TextStyle(fontSize: 18, fontFamily: "Google Sans")),
               ),
             ),
             ElevatedButton.icon(
@@ -248,11 +254,13 @@ class _SettingsPageState extends State<SettingsPage> {
                 backgroundColor: const Color.fromRGBO(0, 0, 0, 0),
                 shadowColor: const Color.fromRGBO(0, 0, 0, 0),
                 shape: LinearBorder(),
+                foregroundColor: Theme.of(context).colorScheme.onSurface,
+                iconColor: Theme.of(context).colorScheme.primary,
               ),
               icon: Icon(Icons.info_outline, size: 24),
               label: const Padding(
                 padding: EdgeInsets.all(14),
-                child: Text("About", style: TextStyle(fontSize: 18, fontFamily: "Google Sans", color: Colors.white)),
+                child: Text("About", style: TextStyle(fontSize: 18, fontFamily: "Google Sans")),
               ),
             ),
           ],

@@ -1,5 +1,5 @@
 import 'package:aime_gekichumai_hub/pages/web_view_page_usefullink.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'web_view_page_gamedataarcade.dart';
 import 'web_view_page_cardmanage.dart';
@@ -11,7 +11,7 @@ class HomePage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-          title: Text("AmuseLink"),
+          title: Text("RhyCade Hub"),
         ),
         body: Center(
           child: Column(
@@ -51,7 +51,7 @@ class HomePage extends StatelessWidget {
                       ),
                       FilledButton(
                         onPressed: () {
-                          Navigator.of(context).push(MaterialPageRoute(builder: (context) => WebViewPageGekiChuMai(regionVersion: "", game: "sdvxNabla")));
+                          Navigator.of(context).push(MaterialPageRoute(builder: (context) => WebViewPageGekiChuMai(regionVersion: "", game: "sdvx")));
                         },
                         child: Text("SOUND VOLTEX"),
                       ),

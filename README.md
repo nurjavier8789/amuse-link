@@ -1,4 +1,12 @@
-`(Renaming coming soon)`
+`(Coming Soon)`
+# RhyCade Hub (Rhythm Arcade Hub)
+
+Manage all rhythm game data stat in one app using webview!\
+No need for you to search the link again!
+
+---------
+
+`(Old name 2)`
 # AmuseLink (Amusement-IC Link)
 
 Manage SEGA, Bandai Namco, Konami arcade in one place using webview (Like MyAime, Banapass, e-amusement). So you don't need to search it on browser again!\

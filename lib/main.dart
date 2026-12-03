@@ -1,5 +1,4 @@
-// import 'package:material_ui/material_ui.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'package:dynamic_color/dynamic_color.dart';
 import 'package:flutter_svg/flutter_svg.dart';
@@ -28,45 +27,33 @@ class Bridge extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return DynamicColorBuilder(
+      builder: (lightDynamic, darkDynamic) {
+        ColorScheme lightScheme;
+        ColorScheme darkScheme;
+
+        if (lightDynamic != null && darkDynamic != null) {
+          lightScheme = lightDynamic;
+          darkScheme = darkDynamic;
+        } else {
+          lightScheme = defaultLightColorScheme;
+          darkScheme = defaultDarkColorScheme;
+        }
+
+        return MaterialApp(
           themeMode: ThemeMode.system,
           theme: ThemeData(
-            // colorScheme: lightScheme,
+            colorScheme: lightScheme,
             useMaterial3: true,
           ),
           darkTheme: ThemeData(
-            // colorScheme: darkScheme,
+            colorScheme: darkScheme,
             useMaterial3: true,
           ),
           home: Init(),
         );
-    // return DynamicColorBuilder(
-    //   builder: (lightDynamic, darkDynamic) {
-    //     // ColorScheme lightScheme;
-    //     // ColorScheme darkScheme;
-
-    //     if (lightDynamic != null && darkDynamic != null) {
-    //       // lightScheme = lightDynamic;
-    //       // darkScheme = darkDynamic;
-    //     } else {
-    //       // lightScheme = defaultLightColorScheme;
-    //       // darkScheme = defaultDarkColorScheme;
-    //     }
-
-    //     return MaterialApp(
-    //       themeMode: ThemeMode.system,
-    //       theme: ThemeData(
-    //         // colorScheme: lightScheme,
-    //         useMaterial3: true,
-    //       ),
-    //       darkTheme: ThemeData(
-    //         // colorScheme: darkScheme,
-    //         useMaterial3: true,
-    //       ),
-    //       home: Init(),
-    //     );
-    //   },
-    // );
+      },
+    );
   }
 }
 
