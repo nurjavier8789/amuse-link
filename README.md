@@ -1,4 +1,8 @@
-`(Renaming coming soon)`
+# RhyCade Hub (Rhythm Arcade Hub)
+
+---------
+
+`(Old name 2)`
 # AmuseLink (Amusement-IC Link)
 
 Manage SEGA, Bandai Namco, Konami arcade in one place using webview (Like MyAime, Banapass, e-amusement). So you don't need to search it on browser again!\
