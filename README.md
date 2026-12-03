@@ -1,4 +1,8 @@
+`(Coming Soon)`
 # RhyCade Hub (Rhythm Arcade Hub)
+
+Manage all rhythm game data stat in one app using webview!\
+No need for you to search the link again!
 
 ---------
 

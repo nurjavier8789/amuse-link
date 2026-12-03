@@ -3,7 +3,7 @@ description: "Manage MyAime, e-amusement, BanaPass in one place!"
 
 publish_to: 'none'
 
-version: 2026.08.1-b
+version: 2026.12.1-b
 
 environment:
   sdk: ^3.11.0
